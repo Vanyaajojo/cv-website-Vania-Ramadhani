@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CV — [Vania Ramadhani]</title>
+  <meta name="description" content="Website CV sederhana, responsif, dan mudah disesuaikan." />
+  <style>
+    :root{
+      --bg:#000000; --card:#cd4980; --muted:#ffffff; --accent1:#000000; --accent2:#000000;
+      --glass: rgb(0, 0, 0);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;background:linear-gradient(135deg,var(--bg),#d94e86 60%);color:#ffffff}
+    a{color:inherit;text-decoration:none}
+    .container{max-width:1000px;margin:36px auto;padding:24px}
+
+    /* Header */
+    header{display:flex;gap:16px;align-items:center}
+    .avatar{width:120px;height:120px;border-radius:18px;overflow:hidden;flex-shrink:0;background:linear-gradient(135deg,var(--accent1),var(--accent2));display:grid;place-items:center;font-weight:700;font-size:36px;color:white}
+    .intro{flex:1}
+    h1{margin:0;font-size:28px}
+    p.role{margin:6px 0 0;color:var(--muted)}
+
+    /* layout */
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:20px;margin-top:22px}
+    @media (max-width:880px){.grid{grid-template-columns:1fr;}.avatar{width:96px;height:96px;border-radius:14px}}
+
+    /* main card */
+    .card{background:linear-gradient(180deg, rgba(0, 0, 0, 0.187), rgb(0, 0, 0));border-radius:16px;padding:18px;box-shadow:0 6px 30px rgba(239, 84, 146, 0.6);backdrop-filter: blur(6px);border:1px solid rgb(203, 84, 122)}
+    section{margin-bottom:14px}
+    .section-title{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+    .pill{background:var(--glass);padding:6px 10px;border-radius:999px;font-size:13px;color:var(--muted)}
+
+    /* skills */
+    .skills{display:flex;flex-wrap:wrap;gap:8px}
+    .skill{background:rgb(92, 54, 66);padding:8px 10px;border-radius:10px;font-size:13px}
+
+    /* timeline */
+    .timeline{display:flex;flex-direction:column;gap:10px}
+    .item{padding:12px;border-radius:10px;background:linear-gradient(90deg, rgba(220, 187, 187, 0.015), transparent)}
+    .item h4{margin:0 0 4px;font-size:15px}
+    .muted{color:var(--muted);font-size:13px}
+
+    /* right column */
+    .meta{display:flex;flex-direction:column;gap:12px}
+    .contact-list{display:flex;flex-direction:column;gap:8px}
+    .contact-row{display:flex;gap:10px;align-items:center}
+    .contact-row svg{width:18px;height:18px;opacity:0.9}
+
+    /* projects */
+    .projects{display:grid;grid-template-columns:1fr;gap:8px}
+    .project{padding:10px;border-radius:10px;background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(145, 103, 103, 0.02))}
+
+    /* footer */
+    footer{margin-top:20px;text-align:center;color:var(--muted);font-size:13px}
+
+    /* buttons */
+    .row{display:flex;gap:10px;align-items:center}
+    .btn{padding:8px 12px;border-radius:10px;background:linear-gradient(90deg,var(--accent1),var(--accent2));color:#fff;font-weight:600;border:none;cursor:pointer}
+    .ghost{background:transparent;border:1px solid rgb(255, 255, 255);padding:8px 12px;border-radius:10px}
+
+    /* print */
+    @media print{body{background:white;color:rgb(255, 255, 255)} .card{box-shadow:none;border:none;background:transparent} .avatar{background:#222;color:#fff} .btn,.ghost{display:none}}
+
+    /* small helpers */
+    .muted-small{color:var(--muted);font-size:12px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="card" style="display:flex;align-items:center;gap:18px">
+      <div class="avatar">CV PRIB/loopy.jpg</div>
+      <div class="intro">
+        <h1>VANIA RAMADHANI</h1>
+        <div class="row" style="margin-top:6px;justify-content:space-between;align-items:center">
+          <div>
+            <p class="role">CV Mahasiswa Teknik Elektro</p>
+            <div class="muted-small">Lokasi • Bahasa • Email</div>
+          </div>
+          <div style="display:flex;gap:8px">
+            <button class="btn" onclick="downloadPDF()">Download PDF</button>
+            <button class="ghost" onclick="window.print()">Print</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="grid">
+      <main>
+        <div class="card">
+          <section id="about">
+            <div class="section-title"><div class="pill">Tentang Saya</div></div>
+            <p>Perkenalkan saya <strong>Vania Ramadhani</strong>, kerap dipanggil <strong>Vanya</strong>. Saya berasal dari Denpasar Bali. Saat ini saya merupakan mahasiswa Teknik Elektro Fakultas Teknik Universitas Udayana
+
+          <section id="skills">
+            <div class="section-title"><div class="pill">Keahlian</div></div>
+            <div class="skills">
+              <div class="skill">Edit JJ</div>
+              <div class="skill">Basic Microsoft</div>
+              <div class="skill">Basic Edited</div>
+              <div class="skill">Comunication</div>
+              <div class="skill">Iman</div>
+              <div class="skill">Rajin Jaga Bumi</div>
+            </div>
+          </section>
+
+          <section id="experience">
+            <div class="section-title"><div class="pill">Pendidikan</div></div>
+            <div class="timeline">
+              <div class="item">
+                <h4>Sekolah Menengah Pertama — SMAS ALBANNA DENPASAR</h4>
+                <div class="muted">2022 - 2025</div>
+                <p class="muted-small">Pengalaman dan pencapaian saya saat SMA yakni menjadi siswa kupu - kupu selama 3 tahun penuh karena belum bisa bergaul saat itu. </p>
+              </div>
+
+              <div class="item">
+                <h4>Sekolah Menengah Pertama — SMP PGRI 1 DENPASAR</h4>
+                <div class="muted">2019 - 2022</div>
+                <p class="muted-small">Pengalam dan pencapaian saya saat SMP yakni dapat merasakan pembelajaran online selama 2 minggu, tapi malah menjadi online 2 tahun penuh.</p>
+              </div>
+            </div>
+          </section>
+
+          <section id="projects">
+            <div class="section-title"><div class="pill">Pengalaman</div></div>
+            <div class="projects">
+              <div class="project">
+                <strong>Jualan Toash</strong> — <span class="muted">Projek Penguatan Profil Pelajar Pancasila</span>
+                <div class="muted-small">Pengalaman yang saya dapat yakni dapat membuat sebuah usaha dari awal seperti survei harga, perhitungan harga, hingga berjualan dan bertemu custumer secara langsung</div>
+              </div>
+              <div class="project">
+                <strong>Mengikuti Pelatihan Sertifikat</strong> — <span class="muted">Sertifikat PSGA</span>
+                <div class="muted-small">Pengalaman yang saya dapat saat melakukan pelatihan ini yakni mendapatkan pembelajaran bagaimana cara membaca Al-Quran secara benar dan cara mengajarkan kepada murid.</div>
+              </div>
+            </div>
+          </section>
+
+          <section id="education">
+            <div class="section-title"><div class="pill">Kelemahan</div></div>
+            <div class="timeline">
+              <div class="item">
+                <h4>Doyan yang beda agama</h4>
+                <div class="muted">Trobossss saja bosquhhh</div>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <footer class="muted-small" style="margin-top:10px"></footer>
+      </main>
+
+      <aside>
+        <div class="meta card">
+          <section id="contact">
+            <div class="section-title"><div class="pill">Kontak</div></div>
+            <div class="contact-list">
+              <div class="contact-row"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M21 8v8a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3V8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><div><strong>INSTAGRAM</strong><div class="muted-small">@vania.r30</div></div></div>
+              <div class="contact-row"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M22 12.1C22 17.6 16.5 22 12 22s-10-4.4-10-9.9S7.5 2 12 2s10 4.4 10 10.1z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><div><strong>LINE</strong><div class="muted-small">@luckygirl.vr</div></div></div>
+              <div class="contact-row"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M21 15v4a2 2 0 0 1-2 2h-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M3 9a9 9 0 0 1 18 0v6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><div><strong>WHATSAAP</strong><div class="muted-small">+62 8133 9957 269 </div></div></div>
+            </div>
+          </section>
+
+          <section id="languages">
+            <div class="section-title"><div class="pill">Bahasa</div></div>
+            <div class="muted-small">Bahasa Indonesia (Agak kepleset) • Batin (Propleyer)</div>
+          </section>
+
+          <section id="hobbies">
+            <div class="section-title"><div class="pill">Hobi</div></div>
+            <div class="muted-small">Design • Musik • Halu • Stalking</div>
+          </section>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <script>
+    // Simple client-side PDF download using print-to-PDF (best-effort).
+    function downloadPDF(){
+      // Try to call print — user can select "Save as PDF" on most browsers.
+      window.print();
+    }
+
+    // Small personalization helper (auto-fill initials for avatar)
+    (function(){
+      try{
+        const name = '[Nama Lengkap]';
+        const avatar = document.querySelector('.avatar');
+        if(name && avatar){
+          const parts = name.trim().split(' ').filter(Boolean);
+          const nitials = parts.map(p=>p[0].toUpperCase()).slice(0,2).join('');
+          if(initials) avatar.textContent = initials;
+        }
+      }catch(e){console.warn(e)}
+    })();
+  </script>
+</body>
+</html>
